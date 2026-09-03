@@ -5,7 +5,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Website-Live-brightgreen?style=for-the-badge)](https://wangpade.github.io/medcounsel-website/)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge)](https://github.com/WangPade/medcounsel-website)
 
-**🌐 线上地址：https://wangpade.github.io/medcounsel-app/**
+**🌐 线上地址：https://wangpade.github.io/medcounsel-website/**
 
 ---
 
