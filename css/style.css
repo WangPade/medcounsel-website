@@ -690,6 +690,17 @@ code {
 }
 
 /* ========== 响应式 ========== */
+/* ========== 平板（769px - 1024px） ========== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container { max-width: 900px; }
+  .hero-meta { gap: 20px; }
+  .about-grid,
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: repeat(2, 1fr); }
+  .section { padding: 64px 0; }
+  .section-head { margin-bottom: 44px; }
+}
+
 @media (max-width: 768px) {
   /* 导航栏——汉堡菜单 */
   .nav-links {
